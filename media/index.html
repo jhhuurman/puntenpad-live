@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voor media · Football GhostSeason</title>
+  <meta name="description" content="Gratis grafieken voor tv, websites, kranten en podcasts: vergelijk het puntenverloop van clubs en seizoenen. Gebruik met bronvermelding.">
+  <meta property="og:title" content="Football GhostSeason voor media">
+  <meta property="og:description" content="Gratis grafieken voor uitzendingen en artikelen, met bronvermelding.">
+  <meta name="theme-color" content="#17794A">
+  <meta name="tdm-reservation" content="1">
+  <meta name="tdm-policy" content="https://footballghostseason.com/voorwaarden/">
+  <style>
+    :root {
+      --grassA: #17794A; --grassB: #1C8552; --chalk: rgba(255,255,255,.28); --kicker: #C6F7A8;
+      --bg: #F4F5F2; --card: #FFFFFF; --text: #15181C; --muted: #5E6670; --border: #E1E4E0; --accent: #127A4B; --soft: #E4F3EA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --grassA: #0F3D27; --grassB: #12452D; --chalk: rgba(255,255,255,.18); --kicker: #9BE07A;
+              --bg: #0E1110; --card: #181C1B; --text: #ECEFEC; --muted: #9AA39E; --border: #2A302D; --accent: #3DBE84; --soft: #16261E; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    header {
+      background: repeating-linear-gradient(90deg, var(--grassA) 0 34px, var(--grassB) 34px 68px);
+      color: #fff; border-radius: 0 0 26px 26px; padding: 28px 20px 30px; position: relative; overflow: hidden;
+    }
+    header::after { content: ""; position: absolute; right: -40px; top: 18px; width: 150px; height: 150px; border: 2px solid var(--chalk); border-radius: 50%; }
+    .wrap { max-width: 760px; margin: 0 auto; position: relative; z-index: 1; }
+    .kicker { color: var(--kicker); font-weight: 800; letter-spacing: .18em; font-size: 12px; display: flex; align-items: center; gap: 8px; }
+    .kicker a { color: inherit; text-decoration: none; }
+    h1 { font-size: 38px; line-height: 1.08; margin: 4px 0 8px; letter-spacing: -.02em; }
+    header p { margin: 0; opacity: .9; max-width: 560px; }
+    main { padding: 20px 16px 40px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 18px 20px; margin-bottom: 14px; }
+    .card h2 { margin: 0 0 8px; font-size: 20px; }
+    .muted { color: var(--muted); }
+    ul, ol { margin: 8px 0 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    .credit { background: var(--soft); border-radius: 12px; padding: 12px 14px; margin-top: 10px; font-weight: 700; }
+    .credit code { font: inherit; }
+    .steps li::marker { font-weight: 800; color: var(--accent); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 18px; border-radius: 12px;
+           font-weight: 800; text-decoration: none; background: var(--accent); color: #fff; margin-top: 12px; }
+    a { color: var(--accent); }
+    .lang { position: absolute; right: 0; top: 0; color: #fff; font-weight: 700; font-size: 14px; background: rgba(255,255,255,.16);
+            border: 0; border-radius: 17px; padding: 6px 14px; cursor: pointer; }
+    footer { text-align: center; font-size: 13px; color: var(--muted); padding: 0 16px 30px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <button class="lang" id="lang" type="button">EN</button>
+      <div class="kicker"><a href="/">FOOTBALL GHOSTSEASON</a></div>
+      <h1 data-i18n="title">Voor media</h1>
+      <p data-i18n="intro">Gratis grafieken voor tv, websites, kranten en podcasts. Laat in één beeld zien hoe clubs en seizoenen zich tot elkaar verhouden: wedstrijd voor wedstrijd, sinds 1995, in negen Europese competities.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="card">
+      <h2 data-i18n="whatTitle">Wat je ermee kunt laten zien</h2>
+      <ul>
+        <li data-i18n="w1">Loopt de koploper voor of achter op zijn eigen kampioensjaar, of op het recordseizoen van de competitie?</li>
+        <li data-i18n="w2">Hoe doet een nieuwe trainer het na 10, 20 of 30 wedstrijden, vergeleken met de vorige trainer?</li>
+        <li data-i18n="w3">Doelpunten voor en tegen, punten per wedstrijd en de stand na elke speelronde.</li>
+        <li data-i18n="w4">Clubs uit verschillende landen en seizoenen in één grafiek: Ajax 1995 naast PSV nu, of Feyenoord naast Celtic.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="useTitle">Gratis gebruik, met bronvermelding</h2>
+      <p data-i18n="use1">Je mag de afbeeldingen (grafieken en tabellen) die je met de app maakt gratis gebruiken in uitzendingen, video's, artikelen, nieuwsbrieven, podcasts en op social media, ook in commerciële programma's. Dat mag onder deze voorwaarden:</p>
+      <ol>
+        <li data-i18n="c1">De bron staat zichtbaar in beeld. In het breedbeeldformaat staat die er al in: laat die balk staan en snijd hem niet weg.</li>
+        <li data-i18n="c2">De bron wordt ook genoemd. In uitzendingen, video's en podcasts zeg je hardop dat de cijfers van Football GhostSeason komen, bijvoorbeeld: "volgens Football GhostSeason". In artikelen en posts noem je de bron in de tekst of het bijschrift.</li>
+        <li data-i18n="c3">Verander de cijfers niet. Een eigen titel of uitsnede van de grafiek mag, zolang de bron zichtbaar blijft.</li>
+      </ol>
+      <div class="credit"><span data-i18n="creditLabel">Bronvermelding:</span> <code data-i18n="creditText">Bron: Football GhostSeason · footballghostseason.com</code></div>
+      <p data-i18n="use3">Houd je je niet aan deze voorwaarden, dan vervalt de toestemming.</p>
+      <p class="muted" data-i18n="use2">De cijfers komen uit openbare bronnen; die staan in de app onder "Over de gegevens en bronnen". We controleren ze zorgvuldig, maar kunnen geen garantie geven: twijfel je bij een opvallend cijfer, mail ons gerust.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="notTitle">Niet toegestaan zonder onze toestemming</h2>
+      <p data-i18n="not0">De toestemming hierboven geldt voor de afbeeldingen, niet voor de database erachter. Zonder schriftelijke toestemming mag je niet:</p>
+      <ul>
+        <li data-i18n="n1">de cijfers of tabellen overnemen in een eigen database, app, website, dienst of dataset, of ze verkopen;</li>
+        <li data-i18n="n2">gegevens of grafieken automatisch of in bulk ophalen uit de app, de website of onze datafeed;</li>
+        <li data-i18n="n3">onze gegevens of afbeeldingen gebruiken om AI-modellen te trainen;</li>
+        <li data-i18n="n4">de afbeeldingen gebruiken in reclame, om een product aan te prijzen, of zo dat het lijkt alsof wij een club, merk of bedrijf steunen.</li>
+      </ul>
+      <p class="muted" data-i18n="not5">Alle regels staan in de gebruiksvoorwaarden: footballghostseason.com/voorwaarden</p>
+      <a class="btn" href="/voorwaarden/" data-i18n="termsBtn">Gebruiksvoorwaarden</a>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="howTitle">Zo maak je een grafiek voor in beeld</h2>
+      <ol class="steps">
+        <li data-i18n="h1">Download de gratis app en kies de clubs en seizoenen die je wilt vergelijken (tot vijf lijnen).</li>
+        <li data-i18n="h2">Kies punten, doelpunten voor of tegen, en het aantal wedstrijden.</li>
+        <li data-i18n="h3">Tik op <b>Delen</b> en kies <b>Breedbeeld</b>: je krijgt een afbeelding van 1920 × 1080 pixels (full HD, 16:9), met de bron er al in.</li>
+        <li data-i18n="h4">Bewaar of stuur de afbeelding naar je redactie of regie.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="customTitle">Iets op maat nodig?</h2>
+      <p data-i18n="custom1">Een vergelijking die de app nog niet kan maken, een grafiek in de huisstijl van je programma, of de cijfers achter een grafiek? Mail ons, liefst een paar dagen voor de uitzending of publicatie.</p>
+      <a class="btn" href="mailto:media@footballghostseason.com" data-i18n="mail">Mail media@footballghostseason.com</a>
+      <p class="muted" data-i18n="custom2">We horen ook graag wanneer en waar je een grafiek hebt gebruikt.</p>
+    </section>
+  </main>
+  <footer><a href="/">footballghostseason.com</a> · <a href="/voorwaarden/" data-i18n="terms">Voorwaarden</a> · <a href="/privacy/">Privacy</a> · © Snapjehapje</footer>
+  <script>
+    const T = {
+      en: {
+        title: 'For media',
+        intro: 'Free charts for TV, websites, newspapers and podcasts. Show in one picture how clubs and seasons compare: match by match, since 1995, in nine European leagues.',
+        whatTitle: 'What you can show',
+        w1: 'Is the leader ahead of or behind its own title season, or the league’s record season?',
+        w2: 'How is a new coach doing after 10, 20 or 30 matches, compared with the previous coach?',
+        w3: 'Goals for and against, points per match and the table after every round.',
+        w4: 'Clubs from different countries and seasons in one chart: Ajax 1995 next to PSV today, or Feyenoord next to Celtic.',
+        useTitle: 'Free to use, with credit',
+        use1: 'You may use the images (charts and tables) you make with the app for free in broadcasts, videos, articles, newsletters, podcasts and on social media, including commercial programmes. You may do so under these conditions:',
+        c1: 'The source is visible on screen. The widescreen format already includes it: keep that bar and do not crop it off.',
+        c2: 'The source is also named. In broadcasts, videos and podcasts you say out loud that the numbers come from Football GhostSeason, for example: “according to Football GhostSeason”. In articles and posts you name the source in the text or caption.',
+        c3: 'Do not change the numbers. Your own title or a crop of the chart is fine, as long as the source stays visible.',
+        creditLabel: 'Credit:',
+        creditText: 'Source: Football GhostSeason · footballghostseason.com',
+        use3: 'If you do not follow these conditions, the permission ends.',
+        use2: 'The numbers come from public sources, listed in the app under “About the data and sources”. We check them carefully but cannot guarantee them: if a striking number looks wrong to you, just email us.',
+        notTitle: 'Not allowed without our permission',
+        not0: 'The permission above applies to the images, not to the database behind them. Without written permission you may not:',
+        n1: 'take the numbers or tables into your own database, app, website, service or dataset, or sell them;',
+        n2: 'fetch data or charts automatically or in bulk from the app, the website or our data feed;',
+        n3: 'use our data or images to train AI models;',
+        n4: 'use the images in advertising, to promote a product, or in a way that suggests we endorse a club, brand or company.',
+        not5: 'All rules are in the terms of use: footballghostseason.com/voorwaarden',
+        termsBtn: 'Terms of use',
+        terms: 'Terms',
+        howTitle: 'How to make a chart for broadcast',
+        h1: 'Download the free app and pick the clubs and seasons you want to compare (up to five lines).',
+        h2: 'Choose points, goals for or against, and the number of matches.',
+        h3: 'Tap Share and choose Widescreen: you get a 1920 × 1080 image (full HD, 16:9) with the source already in it.',
+        h4: 'Save or send the image to your newsroom or control room.',
+        customTitle: 'Need something custom?',
+        custom1: 'A comparison the app cannot make yet, a chart in your programme’s style, or the numbers behind a chart? Email us, ideally a few days before the broadcast or publication.',
+        mail: 'Email media@footballghostseason.com',
+        custom2: 'We would also love to hear when and where you used a chart.',
+      },
+    };
+    const NL = {};
+    document.querySelectorAll('[data-i18n]').forEach((el) => { NL[el.dataset.i18n] = el.innerHTML; });
+    function apply(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const k = el.dataset.i18n;
+        if (lang === 'nl') el.innerHTML = NL[k];
+        else if (T[lang][k]) el.textContent = T[lang][k];
+      });
+      document.title = (lang === 'nl' ? 'Voor media' : 'For media') + ' · Football GhostSeason';
+      document.getElementById('lang').textContent = lang === 'nl' ? 'EN' : 'NL';
+    }
+    let lang = (navigator.language || 'nl').toLowerCase().startsWith('nl') ? 'nl' : 'en';
+    if (lang !== 'nl') apply(lang);
+    document.getElementById('lang').addEventListener('click', () => { lang = lang === 'nl' ? 'en' : 'nl'; apply(lang); });
+  </script>
+</body>
+</html>

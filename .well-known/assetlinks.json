@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.footballghostseason.app",
+      "sha256_cert_fingerprints": [
+        "AA:F0:98:C2:1D:B1:6D:57:C0:06:A6:A5:34:BF:07:95:7A:72:4E:C8:C4:98:C8:B7:AD:97:C8:9B:34:AE:48:B8"
+      ]
+    }
+  }
+]

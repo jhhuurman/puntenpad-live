@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["34PCF26M6X.com.footballghostseason.app"],
+        "components": [
+          { "/": "/v", "comment": "shared comparisons open in the app (not /voorwaarden/)" },
+          { "/": "/v/", "comment": "same, with a trailing slash" }
+        ]
+      }
+    ]
+  }
+}
